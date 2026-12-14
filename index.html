@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -101,7 +101,7 @@
         <a href="#experience" class="hidden sm:inline font-mono text-xs text-muted hover:text-ink transition-colors">experience</a>
         <a href="#about" class="hidden sm:inline font-mono text-xs text-muted hover:text-ink transition-colors">about</a>
         <a href="#contact" class="hidden sm:inline font-mono text-xs text-muted hover:text-ink transition-colors">contact</a>
-        <a href="CV_Haikhal_Baihaqi_.docx" download class="font-mono text-xs px-3 py-1.5 border border-signal text-signal hover:bg-signal hover:text-base transition-colors">CV</a>
+        <a href="CV_Haikhal_Baihaqi.pdf" target="_blank" rel="noopener noreferrer" class="font-mono text-xs px-3 py-1.5 border border-signal text-signal hover:bg-signal hover:text-base transition-colors">cv.pdf</a>
       </div>
     </div>
   </nav>
@@ -110,10 +110,10 @@
 
     <!-- HERO: peta sistem -->
     <section id="home" class="min-h-screen flex flex-col justify-center pt-20 pb-12">
-      <p class="font-mono text-xs text-signal mb-6">single sign-on · workflow · audit — sistem internal yang saling terhubung</p>
+      <p class="font-mono text-xs text-signal mb-6">single sign-on · workflow · audit — internal systems, wired together</p>
 
       <!-- Diagram (desktop) -->
-      <div id="diagram" class="relative hidden md:block mb-10" style="height: 440px;" aria-hidden="true">
+      <div id="diagram" class="relative hidden lg:block mb-10" style="height: 440px;" aria-hidden="true">
         <svg id="wires" class="absolute inset-0 w-full h-full" style="z-index:0;"></svg>
         <div id="node-sso"      class="node node--hub" style="left:50%; top:50%; z-index:2;">SSO · Keycloak<span class="mono">identity hub</span></div>
         <div id="node-d00cs"    class="node" style="left:50%; top:7%;  z-index:2;">d00cs — EDMS<span class="mono">NestJS · Prisma</span></div>
@@ -125,7 +125,7 @@
       </div>
 
       <!-- Daftar (mobile) -->
-      <ul class="md:hidden grid grid-cols-2 gap-2 mb-8 font-mono text-xs">
+      <ul class="lg:hidden grid grid-cols-2 gap-2 mb-8 font-mono text-xs">
         <li class="border border-signal text-ink px-3 py-2 col-span-2">SSO · Keycloak <span class="text-muted">— identity hub</span></li>
         <li class="border border-line text-muted px-3 py-2">d00cs — EDMS</li>
         <li class="border border-line text-muted px-3 py-2">Legal (ALEA)</li>
@@ -139,10 +139,10 @@
       <div class="border border-line bg-panel/70 max-w-xl">
         <h1 class="text-5xl md:text-6xl font-extrabold text-ink px-5 pt-5 pb-4 border-b border-line tracking-tight">Haikhal Baihaqi</h1>
         <dl class="divide-y divide-line font-mono text-xs">
-          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">role</dt><dd class="text-ink">Fullstack Developer — condong backend</dd></div>
-          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">builds</dt><dd class="text-ink">identity, dokumen, workflow approval, audit</dd></div>
+          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">role</dt><dd class="text-ink">Fullstack Developer — backend-leaning</dd></div>
+          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">builds</dt><dd class="text-ink">identity, documents, approval workflows, audit</dd></div>
           <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">stack</dt><dd class="text-ink">Go · NestJS · React · PostgreSQL · Docker</dd></div>
-          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">period</dt><dd class="text-ink">Sep 2025 – Des 2026 · magang, Indonesia Re</dd></div>
+          <div class="flex gap-4 px-5 py-2.5"><dt class="w-24 text-muted shrink-0">period</dt><dd class="text-ink">Sep 2025 – Dec 2026 · Internship, Indonesia Re</dd></div>
         </dl>
       </div>
     </section>
@@ -157,7 +157,7 @@
     <section id="work" class="py-16 scroll-mt-16">
       <div class="flex items-baseline justify-between gap-4 border-b border-line pb-3 mb-8">
         <h2 class="text-xl font-bold text-ink">Work</h2>
-        <span class="font-mono text-xs text-muted">sistem internal — Indonesia Re</span>
+        <span class="font-mono text-xs text-muted">internal systems — Indonesia Re</span>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-10">
@@ -166,7 +166,7 @@
             <h3 class="font-semibold text-ink">HelSa</h3>
             <span class="font-mono text-[11px] text-muted">helpdesk</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Ticketing internal dengan approval berjenjang (Helpdesk → Teknisi → Expert → Principal Reviewer). Workflow-nya berbasis data: role &amp; tahap baru bisa ditambah tanpa deploy.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Internal ticketing with a multi-stage approval workflow (Helpdesk → Technician → Expert → Principal Reviewer). The workflow is data-driven: new roles or steps can be added without a deploy.</p>
           <p class="font-mono text-[11px] text-signal/80">Go · PostgreSQL · Redis · MinIO · React · LDAP</p>
         </article>
 
@@ -175,7 +175,7 @@
             <h3 class="font-semibold text-ink">d00cs — EDMS</h3>
             <span class="font-mono text-[11px] text-muted">document</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Electronic Document Management System: dokumen dari templat, penomoran otomatis, approval berjenjang per versi, verifikasi keaslian via QR code, arsip ber-permission.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Electronic Document Management System: documents from templates, automatic numbering, per-version approval workflows, authenticity checks via QR code, and a permission-based archive.</p>
           <p class="font-mono text-[11px] text-signal/80">NestJS · Prisma · PostgreSQL · Next.js</p>
           <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire ↔ Legal Portal (API) · ← SSO</p>
         </article>
@@ -185,7 +185,7 @@
             <h3 class="font-semibold text-ink">Legal Portal (ALEA)</h3>
             <span class="font-mono text-[11px] text-muted">legal</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Manajemen perkara hukum: Legal Opinion &amp; Document Review dengan RBAC + PBAC, versioning dokumen, dan alur status yang audit-friendly.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Legal case management: Legal Opinion &amp; Document Review with RBAC + PBAC, document versioning, and audit-friendly status flows.</p>
           <p class="font-mono text-[11px] text-signal/80">Go (Gin) · React · PostgreSQL · MinIO</p>
           <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire ↔ d00cs (EDMS) · ← SSO</p>
         </article>
@@ -195,7 +195,7 @@
             <h3 class="font-semibold text-ink">Booking Room &amp; Car</h3>
             <span class="font-mono text-[11px] text-muted">booking</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Booking ruangan sekaligus kendaraan dengan approval (User → General Affairs), OTP/2FA, notifikasi realtime (SSE), booking berulang, dan kalender.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Room and vehicle booking with approval (User → General Affairs), OTP/2FA, real-time notifications (SSE), recurring bookings, and a calendar.</p>
           <p class="font-mono text-[11px] text-signal/80">Go · React · SSE · JWT</p>
         </article>
 
@@ -204,7 +204,7 @@
             <h3 class="font-semibold text-ink">E-Library</h3>
             <span class="font-mono text-[11px] text-muted">library</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Perpustakaan digital multi-role (Member/Librarian/Admin): manajemen buku, peminjaman &amp; perpanjangan dengan tracking keterlambatan, rating, review, notifikasi.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Multi-role digital library (Member/Librarian/Admin): book management, borrowing &amp; renewals with overdue tracking, ratings, reviews, and notifications.</p>
           <p class="font-mono text-[11px] text-signal/80">Go (Gin) · PostgreSQL · React · TypeScript</p>
         </article>
 
@@ -213,7 +213,7 @@
             <h3 class="font-semibold text-ink">Keycloak SSO</h3>
             <span class="font-mono text-[11px] text-muted">identity</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Single sign-on untuk aplikasi internal: satu login Active Directory untuk masuk ke banyak aplikasi (OIDC), realm &amp; client terkelola, deploy via GitLab CI/CD.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Single sign-on for internal apps: one Active Directory login across many apps (OIDC), managed realms &amp; clients, deployed via GitLab CI/CD.</p>
           <p class="font-mono text-[11px] text-signal/80">Keycloak · OIDC · Active Directory · Docker</p>
           <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire → ALEA · d00cs · PPMS (OIDC)</p>
         </article>
@@ -223,34 +223,34 @@
             <h3 class="font-semibold text-ink">PPMS</h3>
             <span class="font-mono text-[11px] text-muted">portfolio mgmt</span>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Project Portfolio Management System: manajemen portofolio proyek dengan event bus, reporting, audit logging, RBAC, dan penyimpanan berkas.</p>
+          <p class="text-sm text-muted leading-relaxed mb-3">Project Portfolio Management System: project portfolio management with an event bus, reporting, audit logging, RBAC, and file storage.</p>
           <p class="font-mono text-[11px] text-signal/80">Go · React · PostgreSQL · MinIO</p>
         </article>
       </div>
 
       <div class="flex items-baseline justify-between gap-4 border-b border-line pb-3 mb-6">
-        <h2 class="text-base font-bold text-ink">Open source &amp; latihan</h2>
-        <span class="font-mono text-xs text-muted">publik</span>
+        <h2 class="text-base font-bold text-ink">Open source &amp; practice</h2>
+        <span class="font-mono text-xs text-muted">public</span>
       </div>
       <div class="grid sm:grid-cols-2 gap-3">
         <a href="https://github.com/Kal-el21/backend-ticket-wisata" target="_blank" rel="noopener noreferrer" class="plate block border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
-          <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Backend Aplikasi Tiket</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
-          <p class="text-sm text-muted mb-3">Dashboard admin untuk memantau aplikasi pemesanan tiket wisata.</p>
+          <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Ticket App Backend</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
+          <p class="text-sm text-muted mb-3">Admin dashboard to monitor a tourism ticket-booking app.</p>
           <p class="font-mono text-[11px] text-signal/80">Laravel</p>
         </a>
         <a href="https://github.com/Kal-el21/app-tiket-wisata" target="_blank" rel="noopener noreferrer" class="plate block border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
-          <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Aplikasi Tiket</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
-          <p class="text-sm text-muted mb-3">Aplikasi mobile untuk membeli tiket wisata.</p>
+          <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Ticket App</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
+          <p class="text-sm text-muted mb-3">Mobile app for buying tourism tickets.</p>
           <p class="font-mono text-[11px] text-signal/80">Flutter</p>
         </a>
         <a href="https://github.com/Kal-el21/simple-ToDoList" target="_blank" rel="noopener noreferrer" class="plate block border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
           <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Simple To-Do List</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
-          <p class="text-sm text-muted mb-3">Proyek to-do list sederhana, dibuat untuk latihan.</p>
+          <p class="text-sm text-muted mb-3">A simple to-do list project, built for practice.</p>
           <p class="font-mono text-[11px] text-signal/80">JavaScript</p>
         </a>
         <a href="https://github.com/Kal-el21/fp-ToDoList-backend-new" target="_blank" rel="noopener noreferrer" class="plate block border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
           <div class="flex items-baseline justify-between gap-2 mb-2"><h3 class="font-semibold text-ink">Final Project To-Do List</h3><span class="font-mono text-[11px] text-muted">github ↗</span></div>
-          <p class="text-sm text-muted mb-3">Tugas akhir di Politeknik IDN — backend untuk aplikasi to-do list.</p>
+          <p class="text-sm text-muted mb-3">Final project at Politeknik IDN — backend for a to-do list app.</p>
           <p class="font-mono text-[11px] text-signal/80">Laravel</p>
         </a>
       </div>
@@ -269,12 +269,12 @@
         <span class="absolute left-16 -translate-x-1/2 bottom-0 w-0 h-0" style="border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #2E4D72;"></span>
 
         <div class="relative mb-8">
-          <span class="absolute -left-20 top-0.5 w-14 text-right font-mono text-[11px] text-muted leading-tight">Sep 2025<br>Des 2026</span>
+          <span class="absolute -left-20 top-0.5 w-14 text-right font-mono text-[11px] text-muted leading-tight">Sep 2025<br>Dec 2026</span>
           <span class="absolute -left-[17px] top-1.5 w-2 h-2 bg-signal"></span>
           <span class="absolute -left-4 top-[11px] w-4 h-px bg-signal"></span>
           <div class="border border-line bg-panel/50 p-5">
-            <h3 class="font-semibold text-ink">Fullstack Developer Intern (Magang) · Indonesia Re</h3>
-            <p class="text-sm text-muted leading-relaxed mt-2 mb-3">Membangun &amp; memelihara sistem internal end-to-end: EDMS, legal, SSO, booking, e-library, dan portfolio management — dari backend (workflow, RBAC, audit) sampai frontend. Termasuk DevOps: CI/CD (GitLab CI &amp; GitHub Actions), Docker, health monitoring, dan QA.</p>
+            <h3 class="font-semibold text-ink">Fullstack Developer Intern · Indonesia Re</h3>
+            <p class="text-sm text-muted leading-relaxed mt-2 mb-3">Built &amp; maintained internal systems end-to-end: EDMS, legal, SSO, booking, e-library, and portfolio management — from backend (workflow, RBAC, audit) to frontend. Including DevOps: CI/CD (GitLab CI &amp; GitHub Actions), Docker, health monitoring, and QA.</p>
             <p class="font-mono text-[11px] text-signal/80">Go · NestJS · React · PostgreSQL · Docker · Keycloak</p>
           </div>
         </div>
@@ -309,8 +309,8 @@
       </div>
       <div class="grid md:grid-cols-3 gap-8">
         <div class="md:col-span-2 space-y-4 text-muted md:text-lg leading-relaxed">
-          <p>Fullstack developer yang fokus membangun sistem internal enterprise — document management, legal, SSO, hingga booking. Terbiasa bekerja dengan Go, NestJS, dan React di atas PostgreSQL, Docker, dan arsitektur yang rapi.</p>
-          <p>Saya senang menyambungkan banyak aplikasi jadi satu platform yang konsisten, menangani logika backend yang kompleks (workflow approval, RBAC, audit) sekaligus merapikan antarmukanya.</p>
+          <p>Fullstack developer focused on building internal enterprise systems — document management, legal, SSO, and booking. Comfortable with Go, NestJS, and React on top of PostgreSQL, Docker, and clean architecture.</p>
+          <p>I enjoy wiring many apps into one consistent platform — handling complex backend logic (approval workflows, RBAC, audit) while keeping the interface tidy.</p>
         </div>
         <div>
           <p class="font-mono text-xs text-muted mb-3">stack</p>
@@ -325,7 +325,7 @@
     <section id="contact" class="py-16 scroll-mt-16">
       <div class="flex items-baseline justify-between gap-4 border-b border-line pb-3 mb-8">
         <h2 class="text-xl font-bold text-ink">Contact</h2>
-        <span class="font-mono text-xs text-signal">terbuka untuk peluang</span>
+        <span class="font-mono text-xs text-signal">open to opportunities</span>
       </div>
       <div class="border border-line bg-panel/60 font-mono text-sm divide-y divide-line max-w-2xl">
         <a href="mailto:haikalbaihaqi99@gmail.com" class="flex gap-4 px-5 py-3 hover:bg-signal/5 transition-colors"><span class="w-20 text-muted shrink-0">email</span><span class="text-ink">haikalbaihaqi99@gmail.com</span></a>
@@ -343,7 +343,8 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Gambar garis koneksi dari hub SSO ke tiap node, hitung ulang saat resize
+    // Garis koneksi hub SSO → node. Animasi "digambar" sekali saat pertama
+    // tampil; resize hanya memposisikan ulang tanpa mengulang animasi.
     (function () {
       const svg = document.getElementById('wires');
       const hub = document.getElementById('node-sso');
@@ -351,12 +352,14 @@
       if (!svg || !hub || !diagram) return;
       const NS = 'http://www.w3.org/2000/svg';
       const targets = ['node-d00cs','node-alea','node-ppms','node-booking','node-elibrary','node-helsa'];
+      let drawn = false, t;
 
       function center(el, box) {
         const r = el.getBoundingClientRect();
         return { x: r.left + r.width / 2 - box.left, y: r.top + r.height / 2 - box.top };
       }
-      function draw() {
+      function build(animate) {
+        if (!diagram.offsetParent) return; // dilewati saat diagram disembunyikan (mobile/tablet)
         const box = diagram.getBoundingClientRect();
         const hc = center(hub, box);
         svg.innerHTML = '';
@@ -371,14 +374,18 @@
           const len = Math.hypot(c.x - hc.x, c.y - hc.y);
           line.style.setProperty('--len', len);
           line.style.setProperty('--delay', (i * 0.08) + 's');
+          if (!animate) { line.style.animation = 'none'; line.style.strokeDashoffset = '0'; }
           svg.appendChild(line);
         });
       }
-      let t;
-      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 120); });
-      if (document.fonts && document.fonts.ready) { document.fonts.ready.then(draw); }
-      window.addEventListener('load', draw);
-      draw();
+      function first() {
+        if (drawn || !diagram.offsetParent) return;
+        build(true); drawn = true;
+      }
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(function () { drawn ? build(false) : first(); }, 120); });
+      if (document.fonts && document.fonts.ready) { document.fonts.ready.then(first); }
+      window.addEventListener('load', first);
+      first();
     })();
   </script>
 </body>
