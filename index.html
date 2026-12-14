@@ -18,7 +18,7 @@
             panel: '#0E2644',
             line: '#2E4D72',
             ink: '#D7E3F2',
-            muted: '#7E9BC0',
+            muted: '#98AFCE',
             signal: '#41E0C4',
           },
           fontFamily: {
@@ -64,7 +64,7 @@
       border-color: #41E0C4; color: #fff; background: #103B5A;
       box-shadow: inset 0 0 0 1px rgba(65,224,196,0.35);
     }
-    .node .mono { display: block; font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-size: 0.65rem; color: #7E9BC0; }
+    .node .mono { display: block; font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-size: 0.65rem; color: #98AFCE; }
 
     .wire { stroke: #41E0C4; stroke-width: 1.4; fill: none; opacity: 0.55; }
     @media (prefers-reduced-motion: no-preference) {
@@ -177,6 +177,7 @@
           </div>
           <p class="text-sm text-muted leading-relaxed mb-3">Electronic Document Management System: dokumen dari templat, penomoran otomatis, approval berjenjang per versi, verifikasi keaslian via QR code, arsip ber-permission.</p>
           <p class="font-mono text-[11px] text-signal/80">NestJS · Prisma · PostgreSQL · Next.js</p>
+          <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire ↔ Legal Portal (API) · ← SSO</p>
         </article>
 
         <article class="plate border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
@@ -186,6 +187,7 @@
           </div>
           <p class="text-sm text-muted leading-relaxed mb-3">Manajemen perkara hukum: Legal Opinion &amp; Document Review dengan RBAC + PBAC, versioning dokumen, dan alur status yang audit-friendly.</p>
           <p class="font-mono text-[11px] text-signal/80">Go (Gin) · React · PostgreSQL · MinIO</p>
+          <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire ↔ d00cs (EDMS) · ← SSO</p>
         </article>
 
         <article class="plate border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors">
@@ -213,6 +215,7 @@
           </div>
           <p class="text-sm text-muted leading-relaxed mb-3">Single sign-on untuk aplikasi internal: satu login Active Directory untuk masuk ke banyak aplikasi (OIDC), realm &amp; client terkelola, deploy via GitLab CI/CD.</p>
           <p class="font-mono text-[11px] text-signal/80">Keycloak · OIDC · Active Directory · Docker</p>
+          <p class="font-mono text-[10px] text-muted mt-3 pt-2 border-t border-line/50">wire → ALEA · d00cs · PPMS (OIDC)</p>
         </article>
 
         <article class="plate border border-line bg-panel/50 p-5 hover:border-signal/60 transition-colors lg:col-span-3">
@@ -259,22 +262,39 @@
         <h2 class="text-xl font-bold text-ink">Experience</h2>
         <span class="font-mono text-xs text-muted">2024 — 2026</span>
       </div>
-      <div class="space-y-6">
-        <div class="border border-line bg-panel/50 p-5">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
+      <!-- Dimension line: experience sebagai rentang terukur 2024 → 2026 -->
+      <div class="relative pl-20">
+        <div class="absolute left-16 top-2 bottom-2 w-px bg-line"></div>
+        <span class="absolute left-16 -translate-x-1/2 top-0 w-0 h-0" style="border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:6px solid #2E4D72;"></span>
+        <span class="absolute left-16 -translate-x-1/2 bottom-0 w-0 h-0" style="border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #2E4D72;"></span>
+
+        <div class="relative mb-8">
+          <span class="absolute -left-20 top-0.5 w-14 text-right font-mono text-[11px] text-muted leading-tight">Sep 2025<br>Des 2026</span>
+          <span class="absolute -left-[17px] top-1.5 w-2 h-2 bg-signal"></span>
+          <span class="absolute -left-4 top-[11px] w-4 h-px bg-signal"></span>
+          <div class="border border-line bg-panel/50 p-5">
             <h3 class="font-semibold text-ink">Fullstack Developer Intern (Magang) · Indonesia Re</h3>
-            <span class="font-mono text-xs text-muted whitespace-nowrap">Sep 2025 – Des 2026</span>
+            <p class="text-sm text-muted leading-relaxed mt-2 mb-3">Membangun &amp; memelihara sistem internal end-to-end: EDMS, legal, SSO, booking, e-library, dan portfolio management — dari backend (workflow, RBAC, audit) sampai frontend. Termasuk DevOps: CI/CD (GitLab CI &amp; GitHub Actions), Docker, health monitoring, dan QA.</p>
+            <p class="font-mono text-[11px] text-signal/80">Go · NestJS · React · PostgreSQL · Docker · Keycloak</p>
           </div>
-          <p class="text-sm text-muted leading-relaxed mb-3">Membangun &amp; memelihara sistem internal end-to-end: EDMS, legal, SSO, booking, e-library, dan portfolio management — dari backend (workflow, RBAC, audit) sampai frontend. Termasuk DevOps: CI/CD (GitLab CI &amp; GitHub Actions), Docker, health monitoring, dan QA.</p>
-          <p class="font-mono text-[11px] text-signal/80">Go · NestJS · React · PostgreSQL · Docker · Keycloak</p>
         </div>
-        <div class="grid sm:grid-cols-2 gap-3">
-          <div class="border border-line bg-panel/40 p-5">
-            <div class="flex items-baseline justify-between gap-2"><h3 class="font-medium text-ink text-sm">Android Developer</h3><span class="font-mono text-xs text-muted">2025</span></div>
+
+        <div class="relative mb-8">
+          <span class="absolute -left-20 top-0.5 w-14 text-right font-mono text-[11px] text-muted">2025</span>
+          <span class="absolute -left-[16px] top-1.5 w-1.5 h-1.5 bg-base border border-muted"></span>
+          <span class="absolute -left-4 top-[9px] w-4 h-px bg-line"></span>
+          <div class="border border-line bg-panel/40 p-4">
+            <h3 class="font-medium text-ink text-sm">Android Developer</h3>
             <p class="text-sm text-muted mt-1">Politeknik IDN</p>
           </div>
-          <div class="border border-line bg-panel/40 p-5">
-            <div class="flex items-baseline justify-between gap-2"><h3 class="font-medium text-ink text-sm">Web Developer</h3><span class="font-mono text-xs text-muted">2024</span></div>
+        </div>
+
+        <div class="relative">
+          <span class="absolute -left-20 top-0.5 w-14 text-right font-mono text-[11px] text-muted">2024</span>
+          <span class="absolute -left-[16px] top-1.5 w-1.5 h-1.5 bg-base border border-muted"></span>
+          <span class="absolute -left-4 top-[9px] w-4 h-px bg-line"></span>
+          <div class="border border-line bg-panel/40 p-4">
+            <h3 class="font-medium text-ink text-sm">Web Developer</h3>
             <p class="text-sm text-muted mt-1">Politeknik IDN</p>
           </div>
         </div>
